@@ -61,8 +61,8 @@ export default function HomePage() {
 	};
 
 	return (
-		<div className="min-h-screen flex flex-col items-center justify-center p-4 bg-gradient-to-br from-black via-gray-700 to-blue-300">
-			<div className="max-w-2xl w-full space-y-8">
+		<div className="min-h-screen flex flex-col items-center justify-center p-4 bg-gray-800">
+			<div className="pt-10 max-w-2xl w-full space-y-8">
 				{/* Header */}
 				<div className="text-center">
 					<h1 className="text-6xl font-bold text-white mb-4">FretboardAI</h1>

@@ -74,8 +74,8 @@ export default function Dashboard() {
 	}
 
 	return (
-		<div className="min-h-screen p-8 bg-gradient-to-br from-black via-gray-700 to-blue-300">
-			<div className="max-w-6xl mx-auto">
+		<div className="min-h-screen p-8 bg-gray-800">
+			<div className="pt-20 max-w-6xl mx-auto">
 				{/* Header */}
 				<div className="flex items-center justify-between mb-8">
 					<div>
